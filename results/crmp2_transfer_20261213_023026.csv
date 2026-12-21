@@ -1,0 +1,7 @@
+homolog_chain,homolog_res,homolog_resname,pseudo_chain,pseudo_res,pseudo_seqid,substituted,dist_A,status
+A1,H63,HIS,C1,H73,73,False,0.42,ok
+A1,H65,HIS,C1,R75,75,True,0.53,ok
+A1,K155,KCX,C1,L165,165,True,0.58,ok
+A1,H188,HIS,C1,H198,198,False,0.04,ok
+A1,H244,HIS,C1,K254,254,True,0.36,ok
+A1,D322,ASP,C1,A332,332,True,0.35,ok

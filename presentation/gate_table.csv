@@ -1,0 +1,9 @@
+target,structure,pdb,tool,n_pockets,dist_A,pocket_rank,score,hit
+TTR,apo (ligand-free),8AWI,p2rank,9,0.38,1,20.06,YES
+TTR,apo (ligand-free),8AWI,fpocket,28,0.35,13,,YES
+TTR,holo-stripped (upper bound),3TCT,p2rank,11,0.42,2,21.65,YES
+TTR,holo-stripped (upper bound),3TCT,fpocket,37,3.59,34,,YES
+TYK2_JH2,"pseudo-apo (AGS stripped; nucleotide, not an inhibitor)",5C03,p2rank,3,3.82,1,22.83,YES
+TYK2_JH2,"pseudo-apo (AGS stripped; nucleotide, not an inhibitor)",5C03,fpocket,18,3.26,4,,YES
+TYK2_JH2,holo-stripped (upper bound),6NZP,p2rank,3,5.06,1,15.25,YES
+TYK2_JH2,holo-stripped (upper bound),6NZP,fpocket,39,2.13,16,,YES

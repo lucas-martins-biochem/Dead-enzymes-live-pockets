@@ -1,0 +1,13 @@
+label,feature,AUC,lo,hi,n
+label_inh,pocket count (weak baseline),0.382,0.15,0.632,22
+label_inh,"fpocket druggability score (geometric, trained)",0.862,0.676,1.0,21
+label_inh,pocket volume (geometric),0.7,0.467,0.912,21
+label_inh,"surviving fraction, fpocket-defined",0.9,0.735,1.0,21
+label_inh,P2Rank score (learned),0.76,0.5,0.956,20
+label_inh,"surviving fraction, P2Rank-defined",0.794,0.577,0.967,21
+label_nt,pocket count (weak baseline),0.397,0.151,0.684,22
+label_nt,"fpocket druggability score (geometric, trained)",0.735,0.475,0.942,21
+label_nt,pocket volume (geometric),0.653,0.4,0.875,21
+label_nt,"surviving fraction, fpocket-defined",0.673,0.433,0.885,21
+label_nt,P2Rank score (learned),0.846,0.615,0.99,20
+label_nt,"surviving fraction, P2Rank-defined",0.867,0.687,1.0,21

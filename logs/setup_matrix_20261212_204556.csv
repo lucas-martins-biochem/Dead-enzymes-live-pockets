@@ -1,0 +1,28 @@
+tool,status,version,note,time
+environment,INFO,,GPU=none,20:27:50
+java>=17,FAIL,"[0.000s][warning][os,container] Cgroup memory controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate",P2Rank 2.5 needs Java 17+,20:28:28
+fpocket (apt),FAIL,,if FAIL: we will try conda-forge,20:28:28
+py:Bio,PASS,1.88,,20:28:39
+py:gemmi,PASS,0.7.5,,20:28:39
+py:pyarrow,PASS,23.0.1,,20:28:39
+py:transformers,PASS,5.24.1,,20:28:40
+py:huggingface_hub,PASS,1.33.0,,20:28:40
+py:torch,PASS,2.14.1+cpu,,20:28:43
+test-structure:1UBQ,PASS,,,20:28:46
+test-structure:1FBL,PASS,,,20:28:46
+net:UniProt REST,PASS,HTTP 200,,20:28:47
+net:AlphaFold DB,PASS,HTTP 200,,20:28:47
+net:PDBe API,PASS,HTTP 200,,20:28:48
+net:RCSB data API,PASS,HTTP 200,,20:28:48
+net:HuggingFace,PASS,HTTP 200,,20:28:48
+net:GitHub,PASS,HTTP 200,,20:28:49
+P2Rank,PASS,2.5.1,"4 pockets on 1FBL, top score 9.77",20:29:27
+ESM-2 650M,PASS,facebook/esm2_t33_650M_UR50D,wild-type is top-1 at 80% of ubiquitin positions on cpu,20:34:22
+fpocket-install,PASS,/content/tools/fpocket/bin/fpocket,built from source,20:35:02
+fpocket,PASS,,20 pockets on 1FBL,20:35:42
+Foldseek,PASS,da3e12287c662f91caa07313f83f6731b7ced430,self-hit TM-score 1.01,20:36:11
+frustration-gpu,PASS,,389 residue-pair records on 1UBQ,20:36:25
+discover:frustraMPNN,INFO,,cloned from https://github.com/RosettaCommons/frustraMPNN; README saved to Drive logs,20:36:41
+discover:FrustrAI-Seq,INFO,,cloned from https://github.com/leuschjanphilipp/FrustrAI-Seq; README saved to Drive logs,20:36:41
+discover:FrustrAI-Seq weights (HF),INFO,,8 files visible,20:36:41
+Boltz,SKIP,,optional layer; enable RUN_BOLTZ later,20:36:58

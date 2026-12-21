@@ -1,0 +1,90 @@
+{
+  "run_id": "20261213_015647",
+  "notebook": "02_transfer_v2",
+  "decisions": [
+    {
+      "event": "catalytic_set",
+      "target": "TYK2_JH2",
+      "homolog": "3LXP",
+      "n": 4,
+      "source": "UniProt features + HRD/DFG/VAIK motif detection"
+    },
+    {
+      "event": "catalytic_set",
+      "target": "TTR",
+      "homolog": "2H1X",
+      "n": 5,
+      "source": "Zanotti et al., J Mol Biol 363:1-9 (2006), Figure 2 and text"
+    },
+    {
+      "event": "identity_check",
+      "mismatches": 0
+    },
+    {
+      "event": "assembly_dependence",
+      "target": "TYK2_JH2",
+      "chains": 1,
+      "max_interface_fraction": 0.0,
+      "assembly_required": false
+    },
+    {
+      "event": "assembly_dependence",
+      "target": "TTR",
+      "chains": 4,
+      "max_interface_fraction": 0.51,
+      "assembly_required": true
+    },
+    {
+      "event": "structures",
+      "target": "TYK2_JH2",
+      "mode": "single chain",
+      "homolog_chains": 1,
+      "pseudo_chains": 1
+    },
+    {
+      "event": "structures",
+      "target": "TTR",
+      "mode": "assembly",
+      "homolog_chains": 4,
+      "pseudo_chains": 4
+    },
+    {
+      "event": "alignment",
+      "target": "TYK2_JH2",
+      "tm": 0.851,
+      "pairs": 246,
+      "rmsd": 2.69,
+      "homolog_chain": "A1",
+      "pseudo_chain": "A1"
+    },
+    {
+      "event": "alignment",
+      "target": "TTR",
+      "tm": 0.966,
+      "pairs": 112,
+      "rmsd": 1.01,
+      "homolog_chain": "A1",
+      "pseudo_chain": "B2"
+    }
+  ],
+  "results": {
+    "gate": [
+      {
+        "target": "TYK2_JH2",
+        "residues_in_contact": 0,
+        "total": 4,
+        "closest_A": 37.75,
+        "verdict": "no contact"
+      },
+      {
+        "target": "TTR",
+        "residues_in_contact": 0,
+        "total": 20,
+        "closest_A": 9.89,
+        "verdict": "no contact"
+      }
+    ]
+  },
+  "started": "2026-12-13T01:56:47",
+  "finished": "2026-12-13T01:57:11"
+}

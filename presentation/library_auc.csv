@@ -1,0 +1,11 @@
+label,feature,AUC,lo,hi,n
+label_inh,P2Rank score at the ancestral site,0.76,0.5,0.956,20
+label_inh,P2Rank rank (inverted),0.48,0.25,0.639,20
+label_inh,fraction of ancestral pocket surviving,0.794,0.577,0.967,21
+label_inh,|frustration shift| vs PKA,0.387,0.13,0.662,21
+label_inh,pocket count only (geometric baseline),0.382,0.15,0.632,22
+label_nt,P2Rank score at the ancestral site,0.846,0.615,0.99,20
+label_nt,P2Rank rank (inverted),0.516,0.333,0.656,20
+label_nt,fraction of ancestral pocket surviving,0.867,0.687,1.0,21
+label_nt,|frustration shift| vs PKA,0.515,0.244,0.796,21
+label_nt,pocket count only (geometric baseline),0.397,0.151,0.684,22

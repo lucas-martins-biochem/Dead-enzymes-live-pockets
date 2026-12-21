@@ -1,0 +1,4 @@
+target,regime,substituted,dF,ancestral_residues,still_pocket,surviving_fraction,best_rank,best_score
+CRMP2,reshaped,4/6,0.57,14,13,0.93,1.0,17.15
+TYK2_JH2,conserved,1/4,0.17,21,15,0.71,1.0,22.7
+TTR,reshaped,5/5,1.01,11,0,0.0,,

@@ -1,0 +1,3 @@
+target,residues_in_contact,total,closest_A,verdict
+TYK2_JH2,4,4,4.29,PASS
+TTR,16,20,2.91,PASS

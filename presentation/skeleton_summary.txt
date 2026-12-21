@@ -1,0 +1,37 @@
+SKELETON VALIDATION  (run 20261212_230643)
+============================================================
+
+QUESTION: on structures where no drug was ever present, do pocket
+finders place a pocket where the approved drug actually binds?
+
+TTR  (tafamidis)
+  scored structure : 8AWI  apo (ligand-free)  1.15 A
+  ground truth     : 3TCT (drug co-crystal)
+  assembly         : 4 chains; superposed RMSD 0.13 A over 115 CA
+  P2Rank           : 0.38 A from drug site, rank 1 of 9
+  fpocket          : 0.35 A from drug site, rank 13 of 28
+
+TYK2_JH2  (deucravacitinib)
+  scored structure : 5C03  pseudo-apo (AGS stripped; nucleotide, not an inhibitor)  1.71 A
+  ground truth     : 6NZP (drug co-crystal)
+  assembly         : 1 chains; superposed RMSD 0.81 A over 258 CA
+  P2Rank           : 3.82 A from drug site, rank 1 of 3
+  fpocket          : 3.26 A from drug site, rank 4 of 18
+
+HEADLINE
+------------------------------------------------------------
+P2Rank ranks the drug site at or near the top on both targets;
+fpocket locates it but buries it among many more pockets.
+This is the geometric-vs-learned ablation, on known positives.
+
+CAVEATS
+------------------------------------------------------------
+- n = 2. Directional, not statistical.
+- TYK2 JH2 has no apo entry; a nucleotide complex was stripped instead
+  (not circular for the drug site, but not ligand-free either).
+- Holo-stripped rows are an upper bound, not an independent result.
+- 8 A hit threshold: pocket centre vs ligand centroid are coarse summaries.
+
+TOOLING
+------------------------------------------------------------
+  {"p2rank": "2.5.1", "gemmi": "0.7.5", "fpocket": "16ff6d5", "python": "3.13.18"}

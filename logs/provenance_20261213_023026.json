@@ -1,0 +1,70 @@
+{
+  "run_id": "20261213_023026",
+  "notebook": "02c_CRMP2",
+  "decisions": [
+    {
+      "event": "structures",
+      "pseudo": "5MKV",
+      "homolog": "4LCS",
+      "why": "4LCS is vertebrate (pufferfish) di-Zn DHPase - closer to human CRMP2 than bacterial enzymes"
+    },
+    {
+      "event": "catalytic_site",
+      "homolog": "4LCS",
+      "n_residues": 5,
+      "method": "metal coordination <= 3.0 A",
+      "residues": "HIS63,HIS65,HIS188,HIS244,ASP322"
+    },
+    {
+      "event": "assembly_dependence",
+      "target": "CRMP2",
+      "homolog_chains": 4,
+      "max_interface_fraction": 0.0,
+      "assembly_required": false
+    },
+    {
+      "event": "alignment",
+      "tm": 0.989,
+      "pairs": 484,
+      "rmsd": 1.02,
+      "homolog_chain": "A1",
+      "pseudo_chain": "C1"
+    },
+    {
+      "event": "assembly_dependence",
+      "target": "CRMP2",
+      "homolog_chains": 4,
+      "max_interface_fraction": 0.0,
+      "assembly_required": false
+    },
+    {
+      "event": "alignment",
+      "tm": 0.989,
+      "pairs": 484,
+      "rmsd": 1.02,
+      "homolog_chain": "A1",
+      "pseudo_chain": "C1"
+    }
+  ],
+  "results": {
+    "pocket_at_ancestral_site": [
+      {
+        "chain": "C1",
+        "tool": "p2rank",
+        "n_pockets": 6,
+        "dist": 7.7,
+        "rank": 1,
+        "score": 17.15
+      },
+      {
+        "chain": "C1",
+        "tool": "fpocket",
+        "n_pockets": 23,
+        "dist": 8.5,
+        "rank": 2,
+        "score": NaN
+      }
+    ]
+  },
+  "finished": "2026-12-13T02:36:08"
+}

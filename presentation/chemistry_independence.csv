@@ -1,0 +1,7 @@
+chemical,strongest_geometric,rho,verdict
+abs_d_volume,fp_drug,-0.36,INDEPENDENT
+p_hydropathy,P_score,0.39,INDEPENDENT
+abs_d_charge,surviving,0.45,partly overlapping
+p_polar_frac,fp_drug,-0.51,partly overlapping
+abs_d_polar_frac,fp_drug,-0.54,partly overlapping
+abs_d_hydropathy,P_score,-0.66,partly overlapping

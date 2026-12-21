@@ -1,0 +1,7 @@
+residue,resname,own_chain,other_chains,interface_fraction
+H63,HIS,211,0,0.0
+H65,HIS,199,0,0.0
+K155,KCX,231,0,0.0
+H188,HIS,189,0,0.0
+H244,HIS,194,0,0.0
+D322,ASP,190,0,0.0

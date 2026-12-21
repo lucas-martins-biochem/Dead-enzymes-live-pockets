@@ -1,0 +1,81 @@
+{
+  "run_id": "20261212_230643",
+  "targets": {
+    "TTR": {
+      "uniprot": "P02766",
+      "holo_pdb": "3TCT",
+      "drug": "tafamidis",
+      "expect_chains": 4,
+      "note": "T4 channel at the dimer-dimer interface of the tetramer"
+    },
+    "TYK2_JH2": {
+      "uniprot": "P29597",
+      "holo_pdb": "6NZP",
+      "drug": "deucravacitinib",
+      "expect_chains": 2,
+      "note": "ATP site of the JH2 pseudokinase domain"
+    }
+  },
+  "choice": {
+    "TTR": {
+      "apo": "8AWI",
+      "holo": "3TCT",
+      "apo_kind": "apo (ligand-free)",
+      "apo_res": 1.15
+    },
+    "TYK2_JH2": {
+      "apo": "5C03",
+      "holo": "6NZP",
+      "apo_kind": "pseudo-apo (AGS stripped; nucleotide, not an inhibitor)",
+      "apo_res": 1.71
+    }
+  },
+  "ref_range": {
+    "TTR": [
+      11,
+      125
+    ],
+    "TYK2_JH2": [
+      580,
+      868
+    ]
+  },
+  "assemblies": {
+    "TTR|holo": "3TCT",
+    "TTR|holostripped": "3TCT",
+    "TTR|apo": "8AWI",
+    "TTR|apofit": "8AWI",
+    "TYK2_JH2|holo": "6NZP",
+    "TYK2_JH2|holostripped": "6NZP",
+    "TYK2_JH2|apo": "5C03",
+    "TYK2_JH2|apofit": "5C03"
+  },
+  "drug_sites": {
+    "TTR": [
+      {
+        "ligand": "3MI",
+        "copies": 1,
+        "centroid": [
+          0.25250000000000006,
+          0.32959999999999995,
+          -26.352549999999997
+        ]
+      }
+    ],
+    "TYK2_JH2": [
+      {
+        "ligand": "LB7",
+        "copies": 1,
+        "centroid": [
+          -10.900806451612901,
+          0.2337741935483869,
+          37.163967741935494
+        ]
+      }
+    ]
+  },
+  "verdict": {
+    "TTR": true,
+    "TYK2_JH2": true
+  }
+}

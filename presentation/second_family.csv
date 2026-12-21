@@ -1,0 +1,16 @@
+gene,status,tm,anc_mapped,n_pockets,pocket_rank,P_score,surviving,source,coverage
+STYX,pseudo,0.855,13.0,1.0,1.0,4.66,0.38,PDB:2R0B,1.0
+MTMR5,pseudo,0.597,12.0,4.0,4.0,2.3,0.25,AlphaFold,1.0
+MTMR13,pseudo,0.594,12.0,5.0,,,0.0,AlphaFold,1.0
+MTMR9,pseudo,0.615,13.0,2.0,,,0.0,AlphaFold,1.0
+MTMR10,pseudo,0.56,13.0,4.0,1.0,3.34,0.23,AlphaFold,1.0
+MTMR11,pseudo,0.553,12.0,9.0,4.0,2.16,0.08,AlphaFold,1.0
+MTMR12,pseudo,0.553,12.0,7.0,1.0,6.96,0.25,AlphaFold,1.0
+PTPN23,pseudo,0.921,13.0,2.0,2.0,0.95,0.38,AlphaFold,1.0
+PTPRN,pseudo,0.94,15.0,5.0,,,0.0,PDB:2I1Y,1.0
+PTPRN2,pseudo,0.939,14.0,2.0,,,0.0,PDB:2QEP,1.0
+EGG,pseudo,,,,,,,,
+PTPN11,active,0.951,16.0,5.0,1.0,9.05,0.88,PDB:2SHP,0.93
+PTEN,active,0.8,11.0,1.0,1.0,4.2,0.73,PDB:1D5R,1.0
+MTM1,active,0.614,12.0,4.0,1.0,5.58,0.58,AlphaFold,1.0
+PTPN6,active,0.92,15.0,3.0,1.0,7.38,0.8,PDB:1FPR,1.0

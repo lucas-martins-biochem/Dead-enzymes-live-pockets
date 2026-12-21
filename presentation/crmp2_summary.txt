@@ -1,0 +1,15 @@
+CRMP2 - BLIND CANDIDATE  (run 20261213_023026)
+==========================================================
+
+pseudoenzyme : CRMP2 / DPYSL2 (Q16555), 5MKV
+homolog      : dihydropyrimidinase, 4LCS (vertebrate, di-Zn)
+site found by: metal coordination (6 residues within 3.0 A of Zn)
+               HIS63, HIS65, KCX155, HIS188, HIS244, ASP322
+
+assembly     : single chain sufficient  (max interface fraction 0.00)
+transfer     : TM 0.99, 484 residues, RMSD 1.02 A
+decay        : 4/6 ancestral site positions substituted in CRMP2
+pocket       : P2Rank pocket 7.7 A from the ancestral site, rank 1 of 6, score 17.15
+
+NOTE: no approved drug binds CRMP2 at a known site, so this is a prediction,
+      not a validation. Compare the pattern against TTR (reshaped) and TYK2 (conserved).

@@ -1,0 +1,11 @@
+cut,label,kept,positives_kept,negatives_removed,enrichment
+0.3,label_inh,16,5/5,6/17,1.38
+0.3,label_nt,16,7/8,5/14,1.2
+0.4,label_inh,15,5/5,7/17,1.47
+0.4,label_nt,15,7/8,6/14,1.28
+0.5,label_inh,13,5/5,9/17,1.69
+0.5,label_nt,13,7/8,8/14,1.48
+0.6,label_inh,9,4/5,12/17,1.96
+0.6,label_nt,9,6/8,11/14,1.83
+0.7,label_inh,7,3/5,13/17,1.89
+0.7,label_nt,7,5/8,12/14,1.96

@@ -1,0 +1,11 @@
+label,feature,AUC,lo,hi,n
+label_inh,surviving fraction (current best),0.794,0.577,0.967,21
+label_inh,P2Rank (percentile),0.76,0.5,0.956,20
+label_inh,fpocket druggability (percentile),0.862,0.676,1.0,21
+label_inh,consensus: mean of both,0.907,0.733,1.0,20
+label_inh,consensus: min of both,0.862,0.654,1.0,21
+label_nt,surviving fraction (current best),0.867,0.687,1.0,21
+label_nt,P2Rank (percentile),0.846,0.615,0.99,20
+label_nt,fpocket druggability (percentile),0.735,0.475,0.942,21
+label_nt,consensus: mean of both,0.813,0.595,1.0,20
+label_nt,consensus: min of both,0.755,0.5,0.944,21

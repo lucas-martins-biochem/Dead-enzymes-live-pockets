@@ -1,0 +1,73 @@
+docker
+docs
+example
+LICENSE
+notebooks
+pyproject.toml
+README.md
+scripts
+src
+tests
+uv.lock
+weights
+---- grep ----
+./src/frustrampnn/inference/predictor.py:36:        >>> model = FrustraMPNN.from_pretrained("checkpoint.ckpt")
+./src/frustrampnn/inference/predictor.py:77:            checkpoint_path: Path to model checkpoint (.ckpt file)
+./src/frustrampnn/inference/predictor.py:85:            >>> model = FrustraMPNN.from_pretrained("model.ckpt")
+./src/frustrampnn/cli/__init__.py:8:    $ frustrampnn predict --pdb protein.pdb --checkpoint model.ckpt
+./src/frustrampnn/cli/main.py:8:    $ frustrampnn predict --pdb protein.pdb --checkpoint model.ckpt
+./src/frustrampnn/cli/main.py:30:        frustrampnn predict --pdb protein.pdb --checkpoint model.ckpt
+./src/frustrampnn/cli/main.py:33:        frustrampnn predict --pdb protein.pdb --checkpoint model.ckpt --chains A,B
+./src/frustrampnn/cli/main.py:54:    help="Model checkpoint file (.ckpt)",
+./src/frustrampnn/cli/main.py:110:        frustrampnn predict --pdb 1UBQ.pdb --checkpoint model.ckpt
+./src/frustrampnn/cli/main.py:113:        frustrampnn predict -p protein.pdb -c model.ckpt -o results.csv --chains A
+./src/frustrampnn/cli/main.py:116:        frustrampnn predict -p protein.pdb -c model.ckpt --device cpu
+./src/frustrampnn/cli/main.py:222:    help="Model checkpoint file (.ckpt)",
+./src/frustrampnn/cli/main.py:264:        frustrampnn batch *.pdb --checkpoint model.ckpt
+./src/frustrampnn/cli/main.py:267:        frustrampnn batch file1.pdb file2.pdb -c model.ckpt -o results/
+./src/frustrampnn/cli/main.py:380:        frustrampnn train -c config.yaml --resume checkpoint.ckpt
+./src/frustrampnn/cli/main.py:440:    help="Model checkpoint file (.ckpt)",
+./src/frustrampnn/cli/main.py:482:        frustrampnn evaluate --checkpoint model.ckpt
+./src/frustrampnn/cli/main.py:485:        frustrampnn evaluate -c model.ckpt --config config.yaml
+./src/frustrampnn/cli/main.py:488:        frustrampnn evaluate -c model.ckpt -o results.json
+./src/frustrampnn/cli/main.py:509:            ckpt = torch.load(checkpoint, map_location="cpu")
+./src/frustrampnn/cli/main.py:510:            cfg_data = ckpt.get("cfg")
+./src/frustrampnn/__init__.py:9:    >>> model = FrustraMPNN.from_pretrained("checkpoint.ckpt")
+./src/frustrampnn/training/trainer.py:222:            ckpt_path=str(self.resume_from) if self.resume_from else None,
+./src/frustrampnn/training/trainer.py:242:        ckpt = str(checkpoint_path) if checkpoint_path else None
+./src/frustrampnn/training/trainer.py:243:        results = self._trainer.test(self._model, self._test_loader, ckpt_path=ckpt)
+./src/frustrampnn/training/lightning/callbacks.py:146:        >>> checkpoint = load_checkpoint_safe("model.ckpt")
+./src/frustrampnn/validation/__init__.py:11:    >>> model = FrustraMPNN.from_pretrained("checkpoint.ckpt")
+./src/frustrampnn/validation/compare.py:66:        >>> model = FrustraMPNN.from_pretrained("checkpoint.ckpt")
+./src/frustrampnn/validation/compare.py:307:        >>> model = FrustraMPNN.from_pretrained("checkpoint.ckpt")
+./src/frustrampnn/visualization/__init__.py:27:    >>> model = FrustraMPNN.from_pretrained("checkpoint.ckpt")
+./docker/build_singu_from_docker.sh:27:echo "      --pdb protein.pdb --checkpoint model.ckpt --output results.csv"
+./docker/build_docker.sh:26:echo "      --pdb /data/protein.pdb --checkpoint /data/model.ckpt --output /data/results.csv"
+./docker/run_docker.sh:10:#   ./run_docker.sh predict --pdb protein.pdb --checkpoint model.ckpt
+./docker/run_docker.sh:11:#   ./run_docker.sh batch *.pdb --checkpoint model.ckpt
+./docker/run_docker.sh:48:    echo "  $0 predict --pdb protein.pdb --checkpoint model.ckpt"
+./docker/run_docker.sh:51:    echo "  $0 batch *.pdb --checkpoint model.ckpt --output-dir results/"
+./docker/run_singularity.sh:10:#   ./run_singularity.sh predict --pdb protein.pdb --checkpoint model.ckpt
+./docker/run_singularity.sh:11:#   ./run_singularity.sh batch *.pdb --checkpoint model.ckpt
+./docker/run_singularity.sh:48:    echo "  $0 predict --pdb protein.pdb --checkpoint model.ckpt"
+./docker/run_singularity.sh:51:    echo "  $0 --sif /path/to/frustraMPNN.sif predict --pdb protein.pdb --checkpoint model.ckpt"
+./docker/run_singularity.sh:54:    echo "  $0 batch *.pdb --checkpoint model.ckpt --output-dir results/"
+./README.md:174:bash docker/run_docker.sh predict --pdb protein.pdb --checkpoint model.ckpt
+./README.md:189:model = FrustraMPNN.from_pretrained("checkpoint.ckpt")
+./README.md:206:model = FrustraMPNN.from_pretrained("checkpoint.ckpt")
+./README.md:236:frustrampnn predict --pdb protein.pdb --checkpoint model.ckpt --output results.csv
+./README.md:239:frustrampnn predict --pdb protein.pdb --checkpoint model.ckpt --chains A B
+./README.md:242:frustrampnn predict --pdb-dir ./structures/ --checkpoint model.ckpt --output batch_results.csv
+./tests/test_integration.py:394:            FrustraMPNN.from_pretrained("nonexistent.ckpt")
+./tests/test_cli.py:136:        result = runner.invoke(cli, ["predict", "--checkpoint", "model.ckpt"])
+./tests/test_cli.py:169:            cli, ["predict", "--pdb", "nonexistent.pdb", "--checkpoint", "model.ckpt"]
+./tests/test_cli.py:188:            cli, ["predict", "--pdb", str(pdb_file), "--checkpoint", "nonexistent.ckpt"]
+./tests/test_cli.py:218:        result = runner.invoke(cli, ["batch", "--checkpoint", "model.ckpt"])
+./tests/test_regression.py:208:            Path("checkpoints/fireprot_balanced.ckpt"),
+./tests/test_regression.py:209:            Path("inference/checkpoints/fireprot_balanced.ckpt"),
+./tests/test_regression.py:210:            Path.home() / ".cache/frustrampnn/fireprot_balanced.ckpt",
+./tests/test_training_lightning.py:128:            load_checkpoint_safe("/nonexistent/path/model.ckpt")
+./tests/test_inference_predictor.py:21:        FrustraMPNN.from_pretrained("nonexistent.ckpt")
+./docs/validation.md:35:model = FrustraMPNN.from_pretrained("checkpoint.ckpt")
+./docs/validation.md:231:model = FrustraMPNN.from_pretrained("checkpoint.ckpt")
+./docs/index.md:78:FrustraMPNN is released under the MIT License.

@@ -1,0 +1,10 @@
+target,pdb,uniprot,sifts,pipeline_used,residue,verdict
+TYK2_JH1 (homolog),3LXP,1023,1023,1023,D,match
+TYK2_JH1 (homolog),3LXP,930,930,930,K,match
+TYK2_JH1 (homolog),3LXP,903,903,903,L,match
+TYK2_JH1 (homolog),3LXP,1041,1041,1041,D,match
+HIUase (homolog),2H1X,31,12,12,H,match
+HIUase (homolog),2H1X,69,50,50,D,match
+HIUase (homolog),2H1X,71,52,52,R,match
+HIUase (homolog),2H1X,135,116,116,Y,match
+HIUase (homolog),2H1X,138,119,119,S,match

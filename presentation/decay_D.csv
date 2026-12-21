@@ -1,0 +1,7 @@
+target,motif,homolog_aa,homolog_seqid,pseudo_aa,pseudo_seqid,substituted,D_i,esm_top
+TYK2_JH2,Active site,D,1023,N,734,True,0.26,N
+TYK2_JH2,Binding site,L,903,L,595,False,0.0,I
+TYK2_JH2,Binding site,K,930,K,642,False,0.0,K
+TYK2_JH2,DFG,D,1041,D,759,False,0.0,D
+TTR,Binding site,R,31,R,34,False,0.0,K
+TTR,Binding site,F,71,I,73,True,-2.68,L

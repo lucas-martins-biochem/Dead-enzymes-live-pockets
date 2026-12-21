@@ -1,0 +1,4 @@
+target,drug,rmsd,pocket_residues,in_contact,closest_A,verdict
+TYK2_JH2,LB7,0.81,21.0,16.0,1.7,PASS
+TTR,3MI,0.13,11.0,7.0,2.98,PASS
+CRMP2,none,,,,,prediction only

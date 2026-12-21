@@ -1,0 +1,256 @@
+{
+  "run_id": "20261212_230643",
+  "started": "2026-12-12T23:06:43",
+  "notebook": "01_skeleton_v2",
+  "decisions": [
+    {
+      "kind": "structure_choice",
+      "t": "23:10:16",
+      "target": "TTR",
+      "scored": "8AWI",
+      "how": "apo (ligand-free)",
+      "resolution": 1.15,
+      "cover": "100%",
+      "ground_truth": "3TCT"
+    },
+    {
+      "kind": "structure_choice",
+      "t": "23:10:16",
+      "target": "TYK2_JH2",
+      "scored": "8S99",
+      "how": "pseudo-apo (ZS3 stripped)",
+      "resolution": 1.71,
+      "cover": "100%",
+      "ground_truth": "6NZP"
+    },
+    {
+      "kind": "assembly",
+      "t": "23:10:24",
+      "target": "TTR",
+      "expected_chains": 4,
+      "got": 4,
+      "deposited": 2
+    },
+    {
+      "kind": "superposition",
+      "t": "23:10:24",
+      "target": "TTR",
+      "moved": "8AWI",
+      "onto": "3TCT",
+      "rmsd": 0.13,
+      "n_ca": 115
+    },
+    {
+      "kind": "assembly",
+      "t": "23:10:24",
+      "target": "TYK2_JH2",
+      "expected_chains": 1,
+      "got": 2,
+      "deposited": 2
+    },
+    {
+      "kind": "assembly",
+      "t": "23:23:54",
+      "target": "TYK2_JH2",
+      "deposited": 2,
+      "assembly_chains": 2,
+      "expectation": "as expected"
+    },
+    {
+      "kind": "drug_site",
+      "t": "23:23:59",
+      "target": "TTR",
+      "drug": "tafamidis",
+      "ligand_code": "3MI",
+      "copies": 2,
+      "distinct_sites": 2
+    },
+    {
+      "kind": "drug_site",
+      "t": "23:23:59",
+      "target": "TYK2_JH2",
+      "drug": "deucravacitinib",
+      "ligand_code": "LB7",
+      "copies": 2,
+      "distinct_sites": 2
+    },
+    {
+      "kind": "superposition",
+      "t": "23:32:16",
+      "target": "TYK2_JH2",
+      "moved": "8S99",
+      "onto": "6NZP",
+      "rmsd": 0.73,
+      "n_ca": 257
+    },
+    {
+      "kind": "structure_choice_override",
+      "t": "23:34:12",
+      "target": "TYK2_JH2",
+      "scored": "5C03",
+      "why": "nucleotide-bound is a more conservative control than an inhibitor-bound entry",
+      "rmsd": 0.81
+    },
+    {
+      "kind": "structure_choice_override",
+      "t": "23:39:16",
+      "target": "TYK2_JH2",
+      "scored": "5C03",
+      "why": "nucleotide-bound is a more conservative control than an inhibitor-bound entry",
+      "rmsd": 0.81
+    }
+  ],
+  "versions": {
+    "p2rank": "2.5.1",
+    "gemmi": "0.7.5",
+    "fpocket": "16ff6d5",
+    "python": "3.13.18"
+  },
+  "structures": {
+    "TTR|holo": {
+      "pdb": "3TCT",
+      "chains_deposited": 2,
+      "chains_assembly": 4,
+      "assembly": "1"
+    },
+    "TTR|holostripped": {
+      "pdb": "3TCT",
+      "chains_deposited": 2,
+      "chains_assembly": 4,
+      "assembly": "1"
+    },
+    "TTR|apo": {
+      "pdb": "8AWI",
+      "chains_deposited": 2,
+      "chains_assembly": 4,
+      "assembly": "1"
+    },
+    "TTR|apofit": {
+      "pdb": "8AWI",
+      "chains_assembly": 4,
+      "rmsd": 0.12865621167174965,
+      "n_ca": 115
+    },
+    "TYK2_JH2|holo": {
+      "pdb": "6NZP",
+      "chains_deposited": 2,
+      "chains_assembly": 2,
+      "assembly": "1"
+    },
+    "TYK2_JH2|holostripped": {
+      "pdb": "6NZP",
+      "chains_deposited": 2,
+      "chains_assembly": 2,
+      "assembly": "1"
+    },
+    "TYK2_JH2|apo": {
+      "pdb": "8S99",
+      "chains_deposited": 3,
+      "chains_assembly": 1,
+      "assembly": "1"
+    },
+    "TYK2_JH2|apofit": {
+      "pdb": "8S99",
+      "chains_assembly": 1,
+      "rmsd": 0.7265501491445492,
+      "n_ca": 257
+    }
+  },
+  "results": {
+    "gate": [
+      {
+        "target": "TTR",
+        "structure": "apo (ligand-free)",
+        "pdb": "8AWI",
+        "tool": "p2rank",
+        "n_pockets": 9,
+        "dist_A": 0.38,
+        "pocket_rank": 1,
+        "score": 20.06,
+        "hit": "YES"
+      },
+      {
+        "target": "TTR",
+        "structure": "apo (ligand-free)",
+        "pdb": "8AWI",
+        "tool": "fpocket",
+        "n_pockets": 28,
+        "dist_A": 0.35,
+        "pocket_rank": 13,
+        "score": NaN,
+        "hit": "YES"
+      },
+      {
+        "target": "TTR",
+        "structure": "holo-stripped (upper bound)",
+        "pdb": "3TCT",
+        "tool": "p2rank",
+        "n_pockets": 11,
+        "dist_A": 0.42,
+        "pocket_rank": 2,
+        "score": 21.65,
+        "hit": "YES"
+      },
+      {
+        "target": "TTR",
+        "structure": "holo-stripped (upper bound)",
+        "pdb": "3TCT",
+        "tool": "fpocket",
+        "n_pockets": 37,
+        "dist_A": 3.59,
+        "pocket_rank": 34,
+        "score": NaN,
+        "hit": "YES"
+      },
+      {
+        "target": "TYK2_JH2",
+        "structure": "pseudo-apo (AGS stripped; nucleotide, not an inhibitor)",
+        "pdb": "5C03",
+        "tool": "p2rank",
+        "n_pockets": 3,
+        "dist_A": 3.82,
+        "pocket_rank": 1,
+        "score": 22.83,
+        "hit": "YES"
+      },
+      {
+        "target": "TYK2_JH2",
+        "structure": "pseudo-apo (AGS stripped; nucleotide, not an inhibitor)",
+        "pdb": "5C03",
+        "tool": "fpocket",
+        "n_pockets": 18,
+        "dist_A": 3.26,
+        "pocket_rank": 4,
+        "score": NaN,
+        "hit": "YES"
+      },
+      {
+        "target": "TYK2_JH2",
+        "structure": "holo-stripped (upper bound)",
+        "pdb": "6NZP",
+        "tool": "p2rank",
+        "n_pockets": 3,
+        "dist_A": 5.06,
+        "pocket_rank": 1,
+        "score": 15.25,
+        "hit": "YES"
+      },
+      {
+        "target": "TYK2_JH2",
+        "structure": "holo-stripped (upper bound)",
+        "pdb": "6NZP",
+        "tool": "fpocket",
+        "n_pockets": 39,
+        "dist_A": 2.13,
+        "pocket_rank": 16,
+        "score": NaN,
+        "hit": "YES"
+      }
+    ],
+    "verdict": {
+      "TTR": true,
+      "TYK2_JH2": true
+    }
+  },
+  "finished": "2026-12-12T23:40:37"
+}

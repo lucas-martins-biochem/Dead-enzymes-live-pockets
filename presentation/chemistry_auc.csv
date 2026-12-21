@@ -1,0 +1,21 @@
+label,feature,AUC,lo,hi,n
+label_inh,surviving fraction (geometric),0.794,0.577,0.967,21
+label_inh,P2Rank score (geometric),0.76,0.5,0.956,20
+label_inh,fpocket druggability (geometric),0.862,0.676,1.0,21
+label_inh,|charge change| vs PKA,0.731,0.356,0.981,21
+label_inh,|hydropathy change|,0.188,0.0,0.434,21
+label_inh,|polar fraction change|,0.425,0.167,0.699,21
+label_inh,|side-chain volume change|,0.4,0.176,0.633,21
+label_inh,|H-bond donor change|,0.712,0.369,0.956,21
+label_inh,polar fraction (absolute),0.512,0.25,0.76,21
+label_inh,hydropathy (absolute),0.512,0.259,0.75,21
+label_nt,surviving fraction (geometric),0.867,0.687,1.0,21
+label_nt,P2Rank score (geometric),0.846,0.615,0.99,20
+label_nt,fpocket druggability (geometric),0.735,0.475,0.942,21
+label_nt,|charge change| vs PKA,0.883,0.648,1.0,21
+label_nt,|hydropathy change|,0.224,0.041,0.455,21
+label_nt,|polar fraction change|,0.357,0.13,0.631,21
+label_nt,|side-chain volume change|,0.551,0.278,0.824,21
+label_nt,|H-bond donor change|,0.699,0.457,0.894,21
+label_nt,polar fraction (absolute),0.469,0.214,0.722,21
+label_nt,hydropathy (absolute),0.622,0.355,0.85,21

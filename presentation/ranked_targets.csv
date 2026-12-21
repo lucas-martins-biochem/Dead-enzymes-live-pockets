@@ -1,0 +1,23 @@
+,gene,label_inh,label_nt,surviving,P_score,pocket_rank,n_pockets,murphy_class,source,dF,known_positive
+1,ILK,0,1,0.85,35.51,1.0,6,4,PDB:9TP9,0.07,nucleotide binder
+2,TYK2,1,0,0.83,25.03,1.0,2,1,PDB:8S99,0.1,inhibitor binder
+3,ULK4,0,1,0.83,15.51,1.0,3,2,PDB:6U5L,0.16,nucleotide binder
+4,IRAK3,1,0,0.78,10.77,1.0,4,1,PDB:6ZIW,0.1,inhibitor binder
+5,JAK2,1,1,0.78,27.88,1.0,1,4,PDB:8BA3,0.09,inhibitor binder
+6,ERBB3,0,1,0.76,7.09,1.0,1,4,PDB:6OP9,0.15,nucleotide binder
+7,MLKL,0,1,0.76,15.45,1.0,5,2,PDB:4MWI,0.13,nucleotide binder
+8,ROR1,0,0,0.67,15.06,1.0,3,1,PDB:6TU9,0.18,
+9,EPHB6,1,1,0.64,14.02,1.0,3,2,AlphaFold,0.0,inhibitor binder
+10,TRIB2,0,0,0.58,4.32,1.0,1,1,PDB:7UPM,0.19,
+11,JAK1,1,1,0.54,5.51,2.0,2,4,AlphaFold,0.09,inhibitor binder
+12,EIF2AK4,0,0,0.5,1.9,1.0,1,1,AlphaFold,0.13,
+13,VRK3,0,0,0.5,4.32,1.0,7,1,PDB:2JII,0.02,
+14,STK40,0,0,0.46,2.11,3.0,5,1,PDB:5L2Q,0.03,
+15,RYK,0,0,0.46,4.0,1.0,2,1,PDB:6TUA,0.09,
+16,SCYL1,0,0,0.36,8.78,1.0,5,1,AlphaFold,0.08,
+17,BUB1B,0,0,0.26,0.74,4.0,4,1,AlphaFold,0.11,
+18,PTK7,0,0,0.19,13.87,1.0,5,1,PDB:6VG3,0.37,
+19,PEAK1,0,0,0.1,2.44,1.0,2,3,PDB:6BHC,0.04,
+20,NRBP1,0,0,0.05,3.83,1.0,3,1,AlphaFold,0.02,
+21,PRAG1,0,0,0.0,,,2,1,PDB:5VE6,0.06,
+22,STRADA,0,1,,,,0,2,PDB:1UPK,,nucleotide binder

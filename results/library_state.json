@@ -1,0 +1,88 @@
+{
+  "run_id": "20261213_234002",
+  "n_targets": 22,
+  "reference": "4WB5",
+  "ancestral_pocket_residues": 26,
+  "auc": [
+    {
+      "label": "label_inh",
+      "feature": "P2Rank score at the ancestral site",
+      "AUC": 0.76,
+      "lo": 0.5,
+      "hi": 0.956,
+      "n": 20
+    },
+    {
+      "label": "label_inh",
+      "feature": "P2Rank rank (inverted)",
+      "AUC": 0.48,
+      "lo": 0.25,
+      "hi": 0.639,
+      "n": 20
+    },
+    {
+      "label": "label_inh",
+      "feature": "fraction of ancestral pocket surviving",
+      "AUC": 0.794,
+      "lo": 0.577,
+      "hi": 0.967,
+      "n": 21
+    },
+    {
+      "label": "label_inh",
+      "feature": "|frustration shift| vs PKA",
+      "AUC": 0.387,
+      "lo": 0.13,
+      "hi": 0.662,
+      "n": 21
+    },
+    {
+      "label": "label_inh",
+      "feature": "pocket count only (geometric baseline)",
+      "AUC": 0.382,
+      "lo": 0.15,
+      "hi": 0.632,
+      "n": 22
+    },
+    {
+      "label": "label_nt",
+      "feature": "P2Rank score at the ancestral site",
+      "AUC": 0.846,
+      "lo": 0.615,
+      "hi": 0.99,
+      "n": 20
+    },
+    {
+      "label": "label_nt",
+      "feature": "P2Rank rank (inverted)",
+      "AUC": 0.516,
+      "lo": 0.333,
+      "hi": 0.656,
+      "n": 20
+    },
+    {
+      "label": "label_nt",
+      "feature": "fraction of ancestral pocket surviving",
+      "AUC": 0.867,
+      "lo": 0.687,
+      "hi": 1.0,
+      "n": 21
+    },
+    {
+      "label": "label_nt",
+      "feature": "|frustration shift| vs PKA",
+      "AUC": 0.515,
+      "lo": 0.244,
+      "hi": 0.796,
+      "n": 21
+    },
+    {
+      "label": "label_nt",
+      "feature": "pocket count only (geometric baseline)",
+      "AUC": 0.397,
+      "lo": 0.151,
+      "hi": 0.684,
+      "n": 22
+    }
+  ]
+}
